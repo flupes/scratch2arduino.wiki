@@ -3,9 +3,8 @@ Welcome to the scratch2arduino wiki!
 General concepts
 
 ```C++
-// This is a comment on a single line
-// Everything after the double-slash will be ignored by the compiler
-// However, these comments are very important to understand your code
+i=i+1;  // This is a comment on a single line
+// Everything after the double-slash is considered comments until a new line
 ```
 ```C++
 /*
@@ -14,6 +13,7 @@ General concepts
   by using the construct slash-star ... star-slash
 */
 ```
+Remember: comments are ignored by the compiler, and thus do not take active part in your running program. However comments are very important explain what the program is doing, to others, and to yourself! Tomorrow you will not remember what your code is supposed to do, or why you coded this way.
 
 | | |
 |--|--|
