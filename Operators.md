@@ -14,7 +14,7 @@ a < b;    // is a smaller than b ?
 a == b;   // is a equal b ? 
 a > b;    // is a greater than b ?
 ```
-**WARNING**: Note that to compare if two values are equal, we use double equal *` == `*. The single equal *` = `* means assignment (see [[GeneralConcepts]])!
+**WARNING**: Note that to compare if two values are equal, we use double equal *` == `*. The single equal *` = `* means assignment (see [[GeneralConcepts#assignment]])!
 
 It is a very common mistake to write an assignment rather than an equality test!
 ```C++
@@ -32,8 +32,8 @@ if ( 11 == a ) { }   // This is a valid test
 ## Logic
 [[https://github.com/flupes/scratch2arduino/blob/master/scratch_operators_logic.png]]
 ```C++
-(a && b );   // condition a AND condition b is true
-(a || b );   // condition a OR condition b is true
+( a && b );   // condition a AND condition b is true
+( a || b );   // condition a OR condition b is true
 ( !c );      // condition NOT c is tru
 ```
 
