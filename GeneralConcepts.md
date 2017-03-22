@@ -42,3 +42,13 @@ while(true) {
   // open and closing curly-braces can also appear on the same line
 }
 ```
+
+## Variables
+
+Like in Scratch, Arduino can store the value of numbers in /variables/ (under the **Data** section in Scratch, /Make a Variable/. Unlike in Scratch where you can store either numbers or text in a variable, in Arduino you need to tell ahead what type of value the variable will store.
+```C++
+int my_integer;        // store any integer number between -32,000 to +32,000
+float my_real_number;  // store numbers with decimal points, like 3.1415 or -10.01
+boolean;               // store either true or false
+```
+## Assignment
