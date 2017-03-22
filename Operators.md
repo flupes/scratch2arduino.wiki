@@ -12,8 +12,7 @@ a/b;
 ```C++
 a<b;
 a==b; // WARNING: Note that to compare if two values are equal, we use the == sign
-      // the single = sign is used for assigment: for example if you want to store 
-      // the number 10 in the variable a, you would write a=10;
+      // the single = sign is used for assignment (see GeneralConcepts).
 a>b;
 ```
 
