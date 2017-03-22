@@ -15,11 +15,11 @@ If you really need another infinite loop, read below
 
 # Loops with conditions
 
-Scratch allows to repeat a sequence of block until a condition become false.
+Scratch allows to repeat a sequence of blocks until a condition become **true**.
 
 [[https://github.com/flupes/scratch2arduino/blob/master/scratch_control_repeat_until.png]]
 
-With Arduino, we can do the same sort of loop, but the condition is reversed: rather than execution the block of commands until something happens, it executes commands **while** something is true.
+With Arduino, we can do the same sort of loop, but the condition is reversed: rather than execution the block of commands *until* something happens, it executes commands *while* something is true.
 
 ```C++
 int index=10;
