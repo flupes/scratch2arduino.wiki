@@ -14,7 +14,7 @@ a < b;    // is a smaller than b ?
 a == b;   // is a equal b ? 
 a > b;    // is a greater than b ?
 ```
-**WARNING**: Note that to compare if two values are equal, we use double equal *` == `*. The single equal *` = `* is used for assignment only (see GeneralConcepts).
+**WARNING**: Note that to compare if two values are equal, we use double equal *` == `*. The single equal *` = `* means assignment (see [[GeneralConcepts]])!
 
 It is a very common mistake to write an assignment rather than an equality test!
 ```C++
