@@ -27,3 +27,9 @@ while ( index > 0 ) {
   index--;   // equivalent to index = index - 1;
 }
 
+This construct allows for infinite loops: just make the condition always true!
+```C++
+while ( true ) {
+  // this will repeat for ever
+}
+However, be careful with such loops: unlike in Scratch where multiple actions can take place simultaneously in your program, the Arduino processors can only do one thing at a time. This means that if you start this infinite loop, no other part of the code will ever be executed, unless you `break;` the loop!
