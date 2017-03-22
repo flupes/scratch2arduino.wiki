@@ -19,6 +19,7 @@ void loop() {
    // here goes your main program
    // this function is called repeatedly
 }
+```
 
 ## Functions
 
