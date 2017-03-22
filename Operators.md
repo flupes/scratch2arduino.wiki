@@ -28,3 +28,16 @@ if ( 11 == a ) { }   // This is a valid test
 // if ( 11 = a ) { } // This line is not valid code and generates an error
 ```
 
+## Logic
+[[https://github.com/flupes/scratch2arduino/blob/master/scratch_operators_logic.png]]
+```C++
+(a && b );   // condition a AND condition b is true
+(a || b );   // condition a OR condition b is true
+( !c );      // condition NOT c is tru
+```
+
+## Math
+[[https://github.com/flupes/scratch2arduino/blob/master/scratch_operators_random.png]]
+```C++
+random(1, 10);
+```
