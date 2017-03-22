@@ -3,7 +3,7 @@ Welcome to the scratch2arduino wiki!
 General concepts
 
 ```C++
-i=i+1;  // This is a comment on a single line
+index++;  // Increment by 1. This is a comment on a single line
 // Everything after the double-slash is considered comments until a new line
 ```
 ```C++
