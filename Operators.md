@@ -37,7 +37,7 @@ if ( 11 == a ) { }   // This is a valid test
 ```
 
 ## Math
-[[https://github.com/flupes/scratch2arduino/blob/master/scratch_operators_random.png]]
+[[https://github.com/flupes/scratch2arduino/blob/master/scratch_operator_random.png]]
 ```C++
 random(1, 10);
 ```
