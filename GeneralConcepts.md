@@ -45,10 +45,19 @@ while(true) {
 
 ## Variables
 
-Like in Scratch, Arduino can store the value of numbers in /variables/ (under the **Data** section in Scratch, /Make a Variable/. Unlike in Scratch where you can store either numbers or text in a variable, in Arduino you need to tell ahead what type of value the variable will store.
+Like in Scratch, Arduino can store the value of numbers in *variables* (under the `Data` section in Scratch, `Make a Variable`. Unlike in Scratch where you can store either numbers or text in a variable, with Arduino, you need to tell ahead what type of value the variable will store.
 ```C++
 int my_integer;        // store any integer number between -32,000 to +32,000
 float my_real_number;  // store numbers with decimal points, like 3.1415 or -10.01
-boolean;               // store either true or false
+boolean door_closed;    // store either true or false
 ```
+There are many other data types for Arduino. You can learn about them in [[Arduino Language Reference | https://www.arduino.cc/en/Reference/HomePage]]
+
 ## Assignment
+
+The instruction to store a value into a variable is called an assignment. The character equal *` = `* is used to declare an assigment.
+```C++
+int a = 10;     // store the value 10 into the variable index
+int b;          // declare a new variable b, but do not store any value in it yet
+b = a + 1;      // now store the value 11 (10+1) in the variable b;
+```
