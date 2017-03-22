@@ -23,8 +23,8 @@ Basic instructions to the computer are statements. Statement resemble short sent
 In Arduino language (which is really C++), statements are terminated by a semi-colon **` ; `**. The semi-colon instruct the computer that a statement is finished, and it can process the next one.
 
 ```C++
-index=0; index=index+10; // You can include multiple statements on a single line, but it is
-                         // easier to read you code when you keep one statement per line.
+index=0; index=index+10; // You can include multiple statements on a single line, however,
+                         // one statement per line of text is often easier to read.
 ```
 
 ## Basic Grammar
@@ -57,7 +57,7 @@ There are many other data types for Arduino. You can learn about them in [[Ardui
 
 The instruction to store a value into a variable is called an assignment. The character equal *` = `* is used to declare an assigment.
 ```C++
-int a = 10;     // store the value 10 into the variable index
+int a = 10;     // store the value 10 into the variable index ( a <-- 10 )
 int b;          // declare a new variable b, but do not store any value in it yet
 b = a + 1;      // now store the value 11 (10+1) in the variable b;
 ```
