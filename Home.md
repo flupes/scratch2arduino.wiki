@@ -1,8 +1,8 @@
 Welcome to the scratch2arduino wiki!
 
-[[General Concepts|GeneralConcepts]]
+[[General Concepts | GeneralConcepts]]
 
-Controls: conditions
+[[Controls: conditions | ControlConditions]
 
-Controls: loops
+[[Controls: loops | ControlLoops]
 
