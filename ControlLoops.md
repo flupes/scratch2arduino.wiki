@@ -57,3 +57,13 @@ for (int i=0; i<10; i++) {
   // This loop will also iterate 10 times, with i ranging from 0 to 9.
 }
 ```
+
+Because with Arduino we control the counter, it does not have to go by 1 increment, and can also be used for you internal purpose.
+```C++
+print("count down... ");
+for (int i=10; i>=0; i--) {
+  print (i);  // This loop will print a count-down sequence: 10 9 8 ... 0
+  delay(1000);
+}
+print("fire!");
+```
