@@ -5,6 +5,7 @@
 if ( index < 0 ) {
   index = 1000;
 }
+```
 
 ## Test and alternative
 
@@ -13,6 +14,6 @@ if ( index < 0 ) {
 if ( 10 == index ) {
   index = 0;
 } else {
-  index++;
+  index++;    // this is equivalent to index=index+1, but is more efficient for the program
 }
-
+```
