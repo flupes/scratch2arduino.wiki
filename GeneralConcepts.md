@@ -36,7 +36,9 @@ With Arduino, blocks of instructions are delimited with curly braces: **`{ ... }
 
 ```C++
 while(true) {
+  // This will print Hello every 1 sec, forever
   print("Hello");
   delay(1000);
+  // open and closing curly-braces can also appear on the same line
 }
 ```
