@@ -26,7 +26,7 @@ int index=10;
 while ( index > 0 ) {
   index--;   // equivalent to index = index - 1;
 }
-
+```
 This construct allows for infinite loops: just make the condition always true!
 ```C++
 while ( true ) {
