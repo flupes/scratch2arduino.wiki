@@ -2,6 +2,7 @@ Welcome to the scratch2arduino wiki!
 
 General concepts
 
+[[https://github.com/flupes/scratch2arduino/blob/master/scratch_comment.png]]
 ```C++
 index++;  // Increment by 1. This is a comment on a single line
 // Everything after the double-slash is considered comments until a new line
