@@ -20,7 +20,7 @@ Remember: comments are ignored by the compiler, and thus do not take active part
 ## Basic Syntax
 
 Basic instructions to the computer are statements. Statement resemble short sentences. In Scratch, each block is a statement.
-In Arduino language (which is really C++), statments are terminated by a semi-colon (","). The semi-colon instruct the computer that a statement is finished, and it can process the next one.
+In Arduino language (which is really C++), statements are terminated by a semi-colon **` , `**. The semi-colon instruct the computer that a statement is finished, and it can process the next one.
 
 ```C++
 index=0; index=index+10; // You can include multiple statements on a single line, but it is
@@ -32,7 +32,7 @@ index=0; index=index+10; // You can include multiple statements on a single line
 Computer programs allow to group statement together. The following Scratch example group the two moving commands and instruct the computer to repeat them for ever. 
 [[https://github.com/flupes/scratch2arduino/blob/master/scratch_group.png]]
 
-With Arduino, blocks of instructions are delimited with curly brace: **`{ ... }`**
+With Arduino, blocks of instructions are delimited with curly braces: **`{ ... }`**
 
 ```C++
 while(true) {
